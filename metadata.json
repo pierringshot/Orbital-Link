@@ -1,0 +1,8 @@
+{
+  "name": "Orbital Link - Multi-Agent Cockpit",
+  "description": "A cyberpunk-styled multi-agent interface using Gemini Live API with anti-glitch audio buffering and visual agent orchestration.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
